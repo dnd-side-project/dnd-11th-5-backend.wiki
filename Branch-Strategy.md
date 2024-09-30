@@ -1,5 +1,4 @@
-## Branch Strategy
-### 트렁크 기반 개발 (Trunk-Based Development, TBD) + gitflow 혼종 방식
+## 트렁크 기반 개발 (Trunk-Based Development, TBD) + gitflow 혼종 방식
 - 모든 개발자가 단일 코드 베이스의 '트렁크' 라는 주 브랜치에서 작업을 수행하는 방식
 → `main` 이라는 주 브랜치 하나를 운용하고, 새로운 기능을 만들기 위해서는 `main`에서 피쳐 브랜치를 만들어서 작업을 하고, PR(Pull Request)을 올린다.
 - [실제 적용 사례](https://tech.mfort.co.kr/blog/2022-08-05-trunk-based-development/)
