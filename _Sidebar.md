@@ -10,5 +10,8 @@
 - [Coding Convention](https://github.com/dnd-side-project/dnd-11th-5-backend/wiki/Coding-Convention)
 - [File Naming](https://github.com/dnd-side-project/dnd-11th-5-backend/wiki/File-Naming-(Controller,-Service,-DTO))
 
+# 테스트 코드
+- [Test Code Guide](https://github.com/dnd-side-project/dnd-11th-5-backend/wiki/Test-Code)
+
 # etc
 - [[IntelliJ] Live Template 생성](https://github.com/dnd-side-project/dnd-11th-5-backend/wiki/%5BIntelliJ%5D-Live-Template-%EC%83%9D%EC%84%B1)
