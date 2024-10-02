@@ -1,0 +1,13 @@
+- controller, service 네이밍
+    - controller
+        - 조회 : get~
+        - 수정 update~
+        - 생성 create~
+        - 삭제 remove~
+    - service
+    - repoository (Spring Data JPA 네이밍)
+        - 조회 find
+        - 생성 save
+        - 삭제 delete
+- DTO 네이밍
+    - ~~Request, PostCreateRequest
